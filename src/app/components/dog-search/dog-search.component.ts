@@ -113,7 +113,7 @@ import { DogService, DogBreed } from '../../services/dog.service';
 
         <p><strong>Por que interceptar peticiones HTTP?</strong></p>
         <ul class="reason-list">
-          <li><strong>Autenticacion:</strong> Anyadir tokens/API keys sin repetir codigo</li>
+          <li><strong>Autenticacion:</strong> Añadir tokens/API keys sin repetir codigo</li>
           <li><strong>Centralizar:</strong> Un solo lugar para cambiar la configuracion</li>
           <li><strong>Reintentos:</strong> Reintentar peticiones fallidas automaticamente</li>
           <li><strong>Logging:</strong> Registrar todas las peticiones para debug</li>
@@ -137,7 +137,7 @@ import { DogService, DogBreed } from '../../services/dog.service';
             <span class="comment">// Solo haces esto...</span><br />
             this.http.get(url)<br /><br />
             <span class="comment"
-              >// Y el interceptor se encarga de anyadir la key automaticamente</span
+              >// Y el interceptor se encarga de añadir la key automaticamente</span
             >
           </code>
         </div>
